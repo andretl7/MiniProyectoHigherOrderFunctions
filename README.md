@@ -197,7 +197,7 @@ que no pueda transformar los caracteres como se espera.
 
 ## Código fuente e instrucciones de ejecución
 La implementación completa y las pruebas están disponibles en
-[MiniProyecto.scala](MiniProyecto.scala).
+[MiniProyecto.sc](MiniProyecto.sc).
 
 1. Abrir el archivo en IntelliJ IDEA.
 2. Ejecutar el archivo scala.
